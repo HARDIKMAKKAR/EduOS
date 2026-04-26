@@ -1,27 +1,38 @@
-# App
+# EduOS – AI-Powered Personalized Learning Platform
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.0.
+## Problem Statement
 
-## Development server
+Modern education often suffers from **fragmented learning systems**, where students rely on multiple platforms like **YouTube, Coursera, books, and tutorials**. This leads to several challenges:
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- **Lack of personalized learning path:** Students struggle to identify which concepts to learn first.
+- **Difficulty identifying knowledge gaps:** Weak areas are often overlooked, causing inefficient learning.
+- **Information overload:** With too many resources available, students can get overwhelmed.
+- **No centralized tracking:** Progress, strengths, and weaknesses are scattered across platforms.
 
-## Code scaffolding
+As a result, students frequently **spend time learning the wrong things** or **learn inefficiently**, reducing overall effectiveness.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## EduOS – Our Solution
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+EduOS is an **AI-powered learning system** designed to address these challenges and provide **personalized, structured, and adaptive learning**. Key innovations include:
 
-## Running unit tests
+### 1. AI Learning Roadmap Generator
+- Students enter a goal, e.g., “Become a Data Scientist”.
+- The AI generates a **structured 8-week roadmap**, including focus skills, topics, and practice tasks.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+### 2. Skill Gap Detection Engine
+- Tracks student performance on quizzes and exercises.
+- Automatically identifies **weak concepts** and highlights areas needing improvement.
 
-## Running end-to-end tests
+### 3. Adaptive Learning System
+- Dynamically updates the learning roadmap based on student **progress and performance**.
+- Ensures students focus on areas where they need the most improvement.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### 4. AI Learning Copilot
+- Acts as a **personal tutor** within the platform.
+- Students can **ask questions** and receive **instant explanations** or guidance on concepts.
 
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### 5. Unified Learning Dashboard
+- Central hub to **track learning progress, strengths, and improvement areas**.
+- Provides visual insights to help students **stay on track** and **optimize their learning**.
